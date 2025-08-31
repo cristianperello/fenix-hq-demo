@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FENIX n – HQ Buenos Aires (Demo)</title>
+  <link rel="icon" href="assets/FENIX.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-left">
+      <img src="assets/FENIX.png" alt="FENIX n" class="logo"/>
+      <span class="brand">FENIX n – HQ Buenos Aires</span>
+    </div>
+    <button class="btn primary" onclick="showTab('oficina')">Acceder</button>
+  </nav>
+
+  <header class="hero">
+    <h1>Toda tu operación <span class="accent">en un solo lugar</span></h1>
+    <p>Oficina Virtual, Red, Agendamientos, Eventos y Biblioteca con materiales oficiales.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#tabs">Probar demo</a>
+      <a class="btn outline" href="#biblioteca">Ver biblioteca</a>
+    </div>
+  </header>
+
+  <main id="tabs" class="tabs">
+    <div class="tablist">
+      <button class="tabbtn active" data-tab="oficina" onclick="showTab('oficina')">Oficina Virtual</button>
+      <button class="tabbtn" data-tab="red" onclick="showTab('red')">Mi Red</button>
+      <button class="tabbtn" data-tab="agenda" onclick="showTab('agenda')">Agendamientos</button>
+      <button class="tabbtn" data-tab="eventos" onclick="showTab('eventos')">Eventos</button>
+      <button class="tabbtn" data-tab="biblioteca" onclick="showTab('biblioteca')">Biblioteca</button>
+      <button class="tabbtn" data-tab="hub" onclick="showTab('hub')">Hub (Linktree)</button>
+      <button class="tabbtn" data-tab="acceso" onclick="showTab('acceso')">Acceso</button>
+    </div>
+
+    <section id="oficina" class="tabcontent show">
+      <div class="grid">
+        <div class="card"><h3>Hoy</h3><p>3 tareas, 2 seguimientos, 1 cierre pendiente</p></div>
+        <div class="card"><h3>Volumen (mes)</h3><p>Puntos: 1.240 · Altas: 6</p></div>
+        <div class="card"><h3>Academia</h3><p>Ruta Día 7 al 85%</p></div>
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <h3>Acciones rápidas</h3>
+          <div class="row">
+            <button class="btn sm primary">Nuevo lead</button>
+            <button class="btn sm outline">Enviar WhatsApp</button>
+            <button class="btn sm outline">Crear enlace pago</button>
+            <button class="btn sm outline">Subir material</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Recordatorios</h3>
+          <ul class="list">
+            <li>09:30 – Llamada con Lucía (demo Squeeze)</li>
+            <li>16:00 – Onboarding Diego (Ruta Día 1)</li>
+            <li>19:00 – Reunión Zoom equipo BA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="red" class="tabcontent">
+      <div class="card"><h3>Actividad por miembro</h3></div>
+      <div class="grid three">
+        <div class="chip"><b>Lucía</b> — Activa · 2 altas / 12 leads</div>
+        <div class="chip"><b>Diego</b> — En formación · 1 alta / 7 leads</div>
+        <div class="chip"><b>Gloria</b> — Activa · 3 altas / 9 leads</div>
+      </div>
+    </section>
+
+    <section id="agenda" class="tabcontent">
+      <div class="card"><h3>Citas y seguimiento</h3></div>
+      <ul class="list">
+        <li class="row between"><span>Hoy 09:30 — Demo Brazalete – Lucía</span><span><button class="btn sm outline">Reprogramar</button> <button class="btn sm primary">Confirmar</button></span></li>
+        <li class="row between"><span>Jue 18:00 — Reunión cierre – Diego</span><span><button class="btn sm outline">Reprogramar</button> <button class="btn sm primary">Confirmar</button></span></li>
+        <li class="row between"><span>Sáb 11:00 — Entrega Squeeze – Gloria</span><span><button class="btn sm outline">Reprogramar</button> <button class="btn sm primary">Confirmar</button></span></li>
+      </ul>
+    </section>
+
+    <section id="eventos" class="tabcontent">
+      <div class="grid two">
+        <div class="card"><h3>Entrenamiento de Consultores</h3><p>5 Sep · 19:00 · Online</p><button class="btn primary">Inscribirme</button></div>
+        <div class="card"><h3>Presentación Oportunidad</h3><p>10 Sep · 20:00 · CABA</p><button class="btn primary">Inscribirme</button></div>
+      </div>
+    </section>
+
+    <section id="biblioteca" class="tabcontent">
+      <div class="stack">
+        <h2>Biblioteca</h2>
+
+        <h3 class="section">Productos y Ciencia</h3>
+        <div class="grid two">
+          <div class="card">
+            <h4>Beneficios Técnicos</h4>
+            <p>Resumen fisiológico y científico.</p>
+            <a class="btn primary" href="assets/Beneficios_Tecnico.pdf" target="_blank">Abrir PDF</a>
+          </div>
+          <div class="card">
+            <h4>Manual Técnico Científico</h4>
+            <p>Compendio para profesionales.</p>
+            <a class="btn primary" href="assets/Manual_Tecnico_Cientifico.pdf" target="_blank">Abrir PDF</a>
+          </div>
+        </div>
+
+        <h3 class="section">Negocio y Plan</h3>
+        <div class="card">
+          <h4>Presentación ADN Nipponflex</h4>
+          <p>Plan de negocio acelerado.</p>
+          <a class="btn primary" href="assets/Presentacion_ADN_Nipponflex.pptx" target="_blank">Abrir PPTX</a>
+        </div>
+
+        <h3 class="section">Eventos y Formación</h3>
+        <p class="muted">Espacio reservado para materiales de entrenamientos y presentaciones.</p>
+      </div>
+    </section>
+
+    <section id="hub" class="tabcontent">
+      <div class="card">
+        <h3>Hub de Herramientas</h3>
+        <p>Acceso rápido al Linktree con herramientas, formularios y redes.</p>
+        <a class="btn primary" href="https://linktr.ee/crisnipponflex" target="_blank">Abrir Linktree</a>
+      </div>
+    </section>
+
+    <section id="acceso" class="tabcontent">
+      <div class="card">
+        <h3>Acceso por Rol (Simulación)</h3>
+        <div class="row wrap">
+          <button class="btn primary" onclick="alert('Vista Consultor simulada')">Consultor</button>
+          <button class="btn outline" onclick="alert('Vista Líder simulada')">Líder</button>
+          <button class="btn outline" onclick="alert('Vista Admin simulada')">Admin</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="y"></span> FENIX n · Demo estética</footer>
+  <script src="app.js"></script>
+</body>
+</html>
